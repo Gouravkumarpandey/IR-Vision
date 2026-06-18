@@ -719,7 +719,7 @@ Built for the **ISRO Remote Sensing Challenge** — advancing India's space tech
 
 <div align="center">
 
-**Built with ❤️ for ISRO | Infrared Intelligence Platform**
+**Infrared Intelligence Platform**
 
 `FastAPI` · `React` · `YOLOv8` · `OpenCV` · `PyWavelets`
 
